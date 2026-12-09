@@ -1,0 +1,62 @@
+[
+  {
+    "nombre": "Pago de internet",
+    "codigo": "SRV-001",
+    "precio": 25.00,
+    "proveedor": "Netlife"
+  },
+  {
+    "nombre": "Pago de agua potable",
+    "codigo": "SRV-002",
+    "precio": 12.50,
+    "proveedor": "EPMAPS"
+  },
+  {
+    "nombre": "Recargas móviles",
+    "codigo": "SRV-003",
+    "precio": 5.00,
+    "proveedor": "Claro"
+  },
+  {
+    "nombre": "Pago de luz eléctrica",
+    "codigo": "SRV-004",
+    "precio": 18.75,
+    "proveedor": "Empresa Eléctrica Quito"
+  },
+  {
+    "nombre": "Pago de telefonía fija",
+    "codigo": "SRV-005",
+    "precio": 10.00,
+    "proveedor": "CNT"
+  },
+  {
+    "nombre": "Televisión por cable",
+    "codigo": "SRV-006",
+    "precio": 30.00,
+    "proveedor": "DirecTV"
+  },
+  {
+    "nombre": "Plan de datos móviles",
+    "codigo": "SRV-007",
+    "precio": 15.00,
+    "proveedor": "Movistar"
+  },
+  {
+    "nombre": "Pago de impuesto predial",
+    "codigo": "SRV-008",
+    "precio": 45.00,
+    "proveedor": "Municipio de Quito"
+  },
+  {
+    "nombre": "Recolección de basura",
+    "codigo": "SRV-009",
+    "precio": 3.50,
+    "proveedor": "EMASEO"
+  },
+  {
+    "nombre": "Matrícula vehicular",
+    "codigo": "SRV-010",
+    "precio": 60.00,
+    "proveedor": "ANT"
+  }
+]
